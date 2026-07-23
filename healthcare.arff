@@ -1,0 +1,16 @@
+@relation Healthcare
+
+@attribute Age numeric
+@attribute Gender {Male, Female}
+@attribute BloodPressure numeric
+@attribute Cholesterol {Normal, High, VeryHigh}
+@attribute Diabetes {0, 1}
+@attribute HeartDisease {0, 1}
+
+@data
+30, Male, 120, Normal, 0, 0
+45, Female, 140, High, 1, 1
+55, Male, 130, Normal, 0, 0
+35, Female, 110, Normal, 1, 0
+50, Male, 150, VeryHigh, 1, 1
+40, Female, 125, High, 0, 0
